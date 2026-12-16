@@ -26,11 +26,11 @@ details{border-top:1px solid var(--line);padding:12px 0}summary{font-family:"Bar
 
 /* Grow: image, shading, and copy share one hero layer. */
 .page-hero.grow-hero{position:relative;isolation:isolate;display:grid;align-items:center;min-height:0;padding:0;background:#0b0908;overflow:hidden}
-.grow-hero-image{position:relative;grid-area:1/1;z-index:0;display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.grow-hero-image{position:relative;grid-area:1/1;z-index:0;display:block;width:100%;height:auto;aspect-ratio:5/3;object-fit:cover}
 .grow-hero:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#0b0908db 0%,#0b09089e 45%,#0b09081f 85%)}
 .grow-hero>.container{position:relative;grid-area:1/1;z-index:2;align-self:center;padding:48px 0}
 .grow-hero .eyebrow{color:#fff2dc;text-shadow:0 2px 8px #000}.grow-hero .eyebrow:before{background:#f2b56e}
 .grow-hero h1{max-width:850px;font-size:clamp(3rem,7vw,7rem);line-height:.93;margin:24px 0;color:#fff7e8;text-shadow:0 3px 18px #000b}
 .grow-hero h1 .accent{color:#ffd18c}.grow-hero p{max-width:500px;margin-bottom:0;color:#fff7e8;text-shadow:0 2px 8px #000}
-@media(min-width:1001px){.grow-hero-image{max-height:850px;object-position:center 60%}}
+@media(min-width:1001px){.grow-hero-image{max-height:680px;object-position:center 60%}}
 @media(max-width:650px){.grow-hero>.container{padding:20px 0}.grow-hero:after{background:linear-gradient(90deg,#0b0908d9,#0b090866)}.grow-hero .eyebrow{font-size:.6rem;letter-spacing:.12em}.grow-hero h1{font-size:clamp(1.9rem,8.5vw,3.5rem);line-height:.98;margin:12px 0}.grow-hero p{font-size:clamp(.8rem,2.8vw,1rem);line-height:1.4;max-width:32ch}}
